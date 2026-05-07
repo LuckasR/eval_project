@@ -1,0 +1,16 @@
+Ici on met les fonctions réutilisables.
+
+Très important.
+
+Exemples :
+
+formatage date
+conversion XML
+calculs
+helpers
+Exemple structure
+utils/
+├── formatDate.js
+├── xmlParser.js
+├── currency.js
+└── validation.js

@@ -1,0 +1,11 @@
+Contient les composants réutilisables UI.
+components/
+├── Navbar.jsx
+├── Sidebar.jsx
+├── ProductCard.jsx
+├── Button.jsx
+└── Modal.jsx
+
+function Button({ text }) {
+  return <button>{text}</button>;
+} 

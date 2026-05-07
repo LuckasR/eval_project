@@ -1,0 +1,10 @@
+Chaque page principale.
+pages/
+├── Home.jsx
+├── Login.jsx
+├── Products.jsx
+└── Dashboard.jsx
+
+Avec React Router :
+
+<Route path="/" element={<Home />} />

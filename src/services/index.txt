@@ -1,0 +1,28 @@
+services/
+
+Très important.
+
+Contient :
+
+   - appels API
+   - fetch
+   - axios
+   - logique backend
+
+Exemple :
+
+services/
+├── productService.js
+├── authService.js
+└── prestashopService.js
+Exemple
+export async function getProducts() {
+
+  const response = await fetch("/api/products");
+
+  return await response.json();
+}
+
+Puis dans React :
+
+import { getProducts } from "../services/productService";

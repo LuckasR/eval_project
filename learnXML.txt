@@ -1,0 +1,23 @@
+Les principales tables contenant les données de test sont :
+
+Table	Contenu
+ps_product	Produits
+ps_product_lang	Noms/descriptions produits
+ps_category	Categories
+ps_category_lang	Noms categories
+ps_customer	Clients
+ps_orders	Commandes
+ps_order_detail	Details commandes
+ps_image	Images produits
+ps_stock_available	Stock
+ps_manufacturer	Marques
+ps_supplier	Fournisseurs
+ps_feature	Caracteristiques
+ps_feature_value	Valeurs caracteristiques
+ps_product_feature	Liaison produit/caracteristique
+ps_attribute	Attributs (taille, couleur)
+ps_attribute_group	Groupes attributs
+ps_product_attribute	Combinaisons produits
+ps_cart	Paniers
+ps_employee	Admins/employes
+ps_configuration	Configuration Prestashop
